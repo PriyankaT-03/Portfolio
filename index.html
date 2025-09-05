@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priyanka T | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      z-index: 1000;
+      transition: 0.3s;
+    }
+    nav .logo { font-size: 26px; font-weight: bold; color: #009688; }
+    nav ul { list-style: none; display: flex; }
+    nav ul li { margin-left: 25px; }
+    nav ul li a {
+      text-decoration: none; color: #333; font-weight: 500; transition: 0.3s;
+    }
+    nav ul li a:hover { color: #009688; }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #e0f7fa, #ffffff);
+      padding: 100px 10% 60px;
+    }
+    .hero-content {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    .hero-text {
+      max-width: 500px;
+    }
+    .hero-text h4 { font-size: 20px; color: #ff6600; margin-bottom: 10px; }
+    .hero-text h1 { font-size: 42px; color: #009688; margin-bottom: 15px; }
+    .hero-text p { font-size: 16px; color: #555; margin-bottom: 20px; line-height: 1.6; }
+    .hero-text .btn {
+      display: inline-block; padding: 12px 25px; border-radius: 30px;
+      font-weight: bold; margin-right: 10px; text-decoration: none; transition: 0.3s;
+    }
+    .btn-primary { background: #009688; color: #fff; }
+    .btn-primary:hover { background: #00796b; }
+    .btn-secondary { background: #ff6600; color: #fff; }
+    .btn-secondary:hover { background: #e65100; }
+    .hero img {
+      width: 260px; height: 260px;
+      border-radius: 50%;
+      border: 8px solid #fff;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    /* Section Styles */
+    section { padding: 80px 10%; background: #fff; }
+    section:nth-child(even) { background: #f9f9f9; }
+    h2 { text-align: center; font-size: 28px; margin-bottom: 30px; color: #009688; }
+
+    /* Grid / Cards */
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px; max-width: 1000px; margin: auto;
+    }
+    .card {
+      background: #fff; padding: 20px; border-radius: 10px; text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 6px 14px rgba(0,0,0,0.15); }
+    .card h3 { margin-bottom: 10px; color: #009688; }
+
+    /* Contact */
+.contact p { text-align: center; font-size: 18px; margin-bottom: 20px; }
+.contact-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;   /* makes it mobile-friendly */
+  margin-top: 20px;
+}
+.contact-box a {
+  padding: 12px 20px;
+  background: #009688;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.contact-box a:hover { background: #00796b; }
+
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 20px; background: #111; color: #fff;
+    }
+    footer a { color: #00ff7f; margin: 0 10px; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Priyanka</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h4>Hello, I'm Priyanka</h4>
+        <h1>Computer Science Engineer</h1>
+        <p>Aspiring Web Developer & Cybersecurity Enthusiast. Passionate about creating impactful web apps and innovative projects.</p>
+        <a href="#contact" class="btn btn-primary">Contact Me</a>
+        <a href="RESUME.pdf" target="_blank" class="btn btn-secondary">View Resume</a>
+      </div>
+      <img src="profile.jpeg" alt="Profile Photo">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="max-width: 800px; margin:auto; text-align:center;">
+      I am a Computer Science and Engineering student (2022–2026) at Bannari Amman Institute of Technology.
+      Skilled in full-stack development, algorithms, and UI/UX. Passionate about building creative web apps
+      and solving technical challenges. I also enjoy drawing, crafting, and dancing.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Programming</h3><p>Java, Python, C</p></div>
+      <div class="card"><h3>Databases</h3><p>SQL, DBMS</p></div>
+      <div class="card"><h3>Web</h3><p>HTML, CSS, JavaScript, React, Node.js</p></div>
+      <div class="card"><h3>Other</h3><p>UI/UX, Cybersecurity</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card"><h3>Age & Gender Recognition</h3><p>Python, OpenCV</p></div>
+      <div class="card"><h3>Brain Stroke Prediction</h3><p>Flask, ML</p></div>
+      <div class="card"><h3>Course File Automation</h3><p>MERN Stack</p></div>
+      <div class="card"><h3>Latency Topology Visualizer</h3><p>React + Globe.js</p></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+    <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-box">
+      <a href="mailto:prithirumal@gmail.com">📧 Email</a>
+      <a href="https://github.com/PriyankaT-03" target="_blank">💻 GitHub</a>
+      <a href="https://www.linkedin.com/in/priyanka-thirumal03/" target="_blank">🔗 LinkedIn</a>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Priyanka T | Portfolio Website
+  </footer>
+
+</body>
+</html>
